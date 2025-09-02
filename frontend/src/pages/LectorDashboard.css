@@ -1,0 +1,62 @@
+.lector-dashboard {
+padding-top: 140px;
+  
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.dashboard-title span {
+  color: #00CC00;
+}
+
+.dashboard-subtitle {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.dashboard-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-icon {
+  font-size: 2.5rem;
+  color: #00CC00;
+  margin-bottom: 10px;
+}
+
+.dashboard-btn {
+  background-color: #00CC00;
+  border: none;
+  font-weight: bold;
+}
+
+.dashboard-btn:hover {
+  background-color: #009900;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

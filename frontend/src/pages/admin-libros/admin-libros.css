@@ -1,0 +1,90 @@
+.admin-libros-container {
+  padding-top: 150px !important;
+  min-height: 50vh;
+}
+
+.admin-title {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #00cc00 !important;
+}
+
+.admin-subtitle {
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* Botones de acción */
+.action-card {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #00cc00;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.action-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 204, 0, 0.4);
+}
+
+.action-card .btn-success {
+  background-color: #00cc00;
+  border: none;
+  font-weight: 700;
+}
+
+.action-card .btn-success:hover {
+  background-color: #009900;
+}
+
+.action-card svg {
+  margin-bottom: 10px;
+}
+
+/* Métricas */
+.metric-card {
+  border-radius: 12px;
+  border-width: 2px !important;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 204, 0, 0.3);
+}
+
+/* Listado de libros */
+.libros-listado-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #00cc00;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.admin-modal .modal-content {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #00cc00;
+}
+
+.admin-modal .modal-header {
+  background: #000;
+  color: #00cc00;
+}
+
+.admin-modal .btn-success {
+  background-color: #00cc00;
+  border: none;
+  font-weight: bold;
+}
+
+.admin-modal .btn-success:hover {
+  background-color: #009900;
+}
+
+.admin-table th,
+.admin-table td {
+  vertical-align: middle;
+}

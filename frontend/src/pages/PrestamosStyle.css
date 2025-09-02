@@ -1,0 +1,46 @@
+.prestamos-container {
+  padding-top: 160px; /* espacio desde arriba */
+  background-color: #000; /* fondo negro */
+  color: #fff; /* texto blanco */
+  min-height: 100vh;
+}
+
+.titulo {
+  color: #00CC00; /* verde principal */
+  font-weight: 700;
+  font-size: 2rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+.tabla-prestamos {
+  background-color: #111;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.tabla-prestamos th {
+  background-color: #00CC00;
+  color: #000;
+  font-weight: bold;
+  text-align: center;
+}
+
+.tabla-prestamos td {
+  text-align: center;
+}
+
+.tabla-prestamos tr:hover {
+  background-color: #00CC00;
+  color: #000;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.mensaje {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 2rem;
+  color: #ccc;
+}

@@ -1,0 +1,75 @@
+/* src/components/ModalStyles.css */
+
+/* Contenedor del modal */
+.custom-modal .modal-content {
+  background-color: #000; /* Fondo negro */
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  border: 2px solid #00CC00;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Header */
+.modal-header-custom {
+  border-bottom: 2px solid #00CC00;
+  background: #111;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom: 2px solid #00CC00 !important; /* fuerza el color verde */
+  color: #fff; /* texto blanco */
+}
+
+/* Cerrar modal (la X) */
+.modal-header-custom .btn-close {
+  filter: invert(1); /* hace que la X sea blanca */
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.modal-header-custom .btn-close:hover {
+  opacity: 1;
+  color: #00CC00; /* opcional: se vuelve verde al pasar el mouse */
+}
+
+/* Body */
+.modal-body-custom {
+  color: #fff;
+}
+
+/* Inputs */
+.modal-body-custom .form-control {
+  border-radius: 8px;
+  border: 1px solid #00CC00;
+  background-color: #111;
+  color: #fff;
+}
+
+.modal-body-custom .form-control::placeholder {
+  color: #aaa;
+}
+
+/* Botón */
+.btn-custom {
+  background: #00CC00 !important;
+  border: none !important; 
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background: #00FF00;
+  color: #000;
+}
+
+/* Animación modal */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

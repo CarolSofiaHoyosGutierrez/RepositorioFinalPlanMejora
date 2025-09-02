@@ -1,0 +1,126 @@
+/* Contenedor principal */
+.home-container {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  position: relative;
+  overflow: hidden; /* evita que la imagen se salga */
+}
+
+/* Imagen (chico con libro) */
+.home-container img {
+  position: absolute;
+  left: 35%;   /* ✅ mantiene la estética que lograste */
+  bottom: 0;
+  max-height: 90%;
+  height: auto;
+  width: auto;
+  z-index: 1;
+  object-fit: contain;
+}
+
+/* Contenido (texto) */
+.home-content {
+  position: relative;
+  right: 20%;  /* ✅ mantiene el efecto que pusiste */
+  z-index: 2;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+  max-width: 600px;
+  padding: 20px;
+}
+
+/* Títulos y párrafos */
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Botón */
+.home-content a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #00cc00;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.home-content a:hover {
+  background-color: #00aa00;
+}
+
+/* ============================= */
+/* RESPONSIVO */
+/* ============================= */
+
+/* Tablets grandes */
+@media (max-width: 1200px) {
+  .home-container img {
+    left: 25%; /* mueve un poco la imagen */
+    max-height: 80%;
+  }
+  .home-content {
+    right: 15%;
+  }
+}
+
+/* Tablets medianas */
+@media (max-width: 992px) {
+  .home-container img {
+    left: 20%;
+    max-height: 70%;
+  }
+  .home-content {
+    right: 10%;
+    max-width: 80%;
+  }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+  .home-container img {
+    left: 15%;
+    max-height: 60%;
+  }
+  .home-content {
+    right: 5%;
+    max-width: 90%;
+    text-align: center;
+  }
+  .home-content h1 {
+    font-size: 2rem;
+  }
+  .home-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Celulares muy pequeños */
+@media (max-width: 480px) {
+  .home-container img {
+    left: 10%;
+    max-height: 50%;
+  }
+  .home-content {
+    right: 0;
+    max-width: 100%;
+  }
+  .home-content h1 {
+    font-size: 1.5rem;
+  }
+  .home-content p {
+    font-size: 0.9rem;
+  }
+}

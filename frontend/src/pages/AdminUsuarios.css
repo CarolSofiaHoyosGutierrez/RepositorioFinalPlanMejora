@@ -1,0 +1,72 @@
+/* Container general */
+.admin-container {
+  background-color: #000000;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 204, 0, 0.3);
+}
+
+/* Título */
+.admin-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+  color: #00CC00;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000000;
+}
+
+/* Input de filtro */
+.filtro-input {
+  background-color: #111111;
+  color: #00CC00;
+  border: 1px solid #00CC00;
+  border-radius: 8px;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.filtro-input:focus {
+  outline: none;
+  box-shadow: 0 0 10px #00CC00;
+  border-color: #00CC00;
+}
+
+/* Tabla */
+.admin-table {
+  background-color: #111111;
+  color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.admin-table th {
+  background-color: #00CC00;
+  color: #000000;
+  font-weight: bold;
+  text-align: center;
+}
+
+.admin-table td {
+  text-align: center;
+}
+
+.admin-table tr:hover {
+  background-color: rgba(0, 204, 0, 0.2);
+}
+
+/* Mensajes */
+.loading-text {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #00CC00;
+  margin-top: 50px;
+}
+
+.no-users {
+  text-align: center;
+  color: #00CC00;
+  font-size: 1.2rem;
+}
